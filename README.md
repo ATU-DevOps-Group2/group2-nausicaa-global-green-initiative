@@ -15,8 +15,7 @@ Group 2 will develop an online application system for a range of grants that sup
 - [Deployment](docs/DEPLOYMENT.md)
 - [Changelog](CHANGELOG.md)
 - [Project Log](docs/PROJECT_LOG.md)
-- [Meetings](#meetings)
-- [Meeting Notes](docs/weekly-meeting-notes/
+- [Meetings and Notes](#meetings-and-notes)
 - [Useful Links](#useful-links)
 - [More Information](#more-information)
 - [Other](#other)
@@ -53,7 +52,7 @@ Sean Doyle
 
 <<>>
 
-# Meetings
+# Meetings and Notes
 
 - Team meeting: Wednesdays at 6:30 PM
 - In class meeting: Tuesdays at around 8:00 PM
@@ -62,6 +61,8 @@ Sean Doyle
 - Sprint retro: TBD
 - Backlog refinement: TBD
 - Task estimation: TBD
+
+[Weekly meeting notes](docs/weekly-meeting-notes/)
 
 # Other
 
