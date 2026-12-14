@@ -38,6 +38,7 @@ Sean Doyle
 - Raju Augustine
 - Maksym Voronianskyi
 - Patrick Affadu
+- Manuel Sanjose
 
 # Project Deadline
 
