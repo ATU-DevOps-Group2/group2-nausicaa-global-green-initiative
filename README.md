@@ -4,24 +4,25 @@ Group 2 will develop an online application system for a range of grants that sup
 
 # Table of Contents
 
+- [Scrum Master](#scrum-master)
 - [Product Owner](#product-owner)
 - [Team Members](#team-members)
 - [Project Deadline](#project-deadline)
-- [Project Specification](#project-specification)
+- [Requirements](docs/REQUIREMENTS.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Process](docs/PROCESS.md)
+- [Quality](docs/QUALITY.md)
+- [Deployment](docs/DEPLOYMENT.md)
+- [Changelog](CHANGELOG.md)
+- [Project Log](docs/PROJECT_LOG.md)
+- [Meetings and Notes](#meetings-and-notes)
 - [Useful Links](#useful-links)
 - [More Information](#more-information)
-- [Risk Register](#risk-register)
-- [Tenants of Design](#tenants-of-design)
-- [Social Contract](#social-contract)
-- [Meetings](#meetings)
-- [Communication](#communication)
 - [Other](#other)
-- [Branching Strategy](#branching-strategy)
-- [Estimating Story Points](#estimating-story-points)
-- [Definition of Ready](#definition-of-ready)
-- [Definition of Done](#definition-of-done)
 
-# Scrum Master <sub>(rotating weekly)</sub>
+# Scrum Master
+
+Rotates weekly.
 
 Week <<1>>: Taniya Offergeld
 
@@ -36,18 +37,11 @@ Sean Doyle
 - Taniya Offergeld
 - Raju Augustine
 - Maksym Voronianskyi
+- Patrick Affadu
 
 # Project Deadline
 
 <<6th April 2027>> - Needs confirmation.  
-
-# Project Specification
-
-<<>>
-
-# Frameworks
-
-<<>>
 
 # Useful Links
 
@@ -58,39 +52,7 @@ Sean Doyle
 
 <<>>
 
-# Risk Register
-
-<<>>
-
-# Tenants of Design
-
-The code framework to be used will be <<>>, we will be programming using the IDE <<>>
-
-# Security
-
-<<>>
-
-# Testing
-
-<<>>
-
-# Environments
-
-<<>>
-
-# Github version control
-
-<<Git>>
-
-# Agile project management methods/principles (jira)
-
-Jira workflow: To Do, In Progress, Review, Done
-
-# Social Contract
-
-<<>>
-
-# Meetings
+# Meetings and Notes
 
 - Team meeting: Wednesdays at 6:30 PM
 - In class meeting: Tuesdays at around 8:00 PM
@@ -100,32 +62,8 @@ Jira workflow: To Do, In Progress, Review, Done
 - Backlog refinement: TBD
 - Task estimation: TBD
 
-# Communication
-
-<<>>
-
-# Agile way of working
-
-<<>>
+[Weekly meeting notes](docs/weekly-meeting-notes/)
 
 # Other
-
-<<>>
-
-# Branching Strategy
-
-<<>>
-
-# Estimating Story Points
-
-The team's velocity is calculated by <<>>.
-
-The team's current story point velocity is "N/A".
-
-# Definition of Ready
-
-<<>>
-
-# Definition of Done
 
 <<>>
