@@ -10,7 +10,7 @@ Individual contributions, with Jira tickets and commit references.
  - Documented the initial Definition of Done (KAN-122).
  - Defined completion evidence requirements (KAN-124).
  - Documented how the definitions apply to Jira work items.
- - GitHub PR: Pending review.
+ - GitHub PR: #8
 
 ## Sean Doyle
 
