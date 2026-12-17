@@ -30,6 +30,7 @@ Initial Scrum Master: Taniya Offergeld
 ### Rotation
 
 | Course Week | Scrum Master | Sprint |
+|---|---|---|
 | 3 | Taniya Offergeld | 1 |
 | 4 | Jacob Anderson | 1 |
 | 5 | Sean Doyle | 2 |
