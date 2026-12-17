@@ -55,13 +55,8 @@ Sean Doyle
 
 # Meetings and Notes
 
-- Team meeting: Wednesdays at 6:30 PM
-- In class meeting: Tuesdays at around 8:00 PM
-- Order of updates: TBD
-- Sprint planning: TBD
-- Sprint retro: TBD
-- Backlog refinement: TBD
-- Task estimation: TBD
+- Tuesdays: 6:30-7:00 PM, before class
+- Wednesdays: 6:30-7:00 PM, before class
 
 [Weekly meeting notes](docs/weekly-meeting-notes/)
 
