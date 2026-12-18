@@ -38,3 +38,35 @@ to record individual project contributions.
 - [Contribution Log Template](TEMPLATE_LOG.md)
 - [GitHub Pull Request #9](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/9)
 ---
+
+## 2026-12-18 | Application Architecture proposal
+
+**Sprint:** Sprint 1<br>
+**Jira:** [KAN-183](https://group2prototype.atlassian.net/browse/KAN-183)<br>
+**Activity type:** Architecture
+
+### Contribution
+
+- Designed the proposed three-tier application architecture.
+- Defined the internal layered backend structure.
+- Analyzed independent component deployment compared
+  with a single deployable monolithic application.
+- Documented architectural advantages, trade-offs
+  and additional implementation requirements.
+- Created the architecture diagram and Markdown document.
+- Established the system architecture overview and review process.
+- Submitted the proposal for team discussion.
+
+### Outcome
+
+- Application Architecture proposal documented.
+- Architecture Draft Pull Request created.
+- Awaiting team feedback and agreement.
+
+### Evidence
+
+- [Application Architecture](../architecture/01-application.md)
+- [System Architecture Overview](../ARCHITECTURE.md)
+- [GitHub Draft PR #10](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/10)
+
+---
