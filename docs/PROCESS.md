@@ -36,7 +36,7 @@ The Definition of Ready (DoR) establishes the minimum criteria a backlog item sh
 
 An item is considered ready when:
 
- - Its purpose and expected outcocme are clearly described.
+ - Its purpose and expected outcome are clearly described.
  - Acceptance criteria are defined and testable.
  - Dependencies and known blockers are identified.
  - The team understands the work sufficiently to estimate it.
@@ -77,7 +77,7 @@ work should only move to Done once all applicable criteria have been met.
 
 ### Applying the Definition of Done in Jira
 
-Before movinng a work item to Done, the assignee should confirm that all applicable completion criteria are met.
+Before moving a work item to Done, the assignee should confirm that all applicable completion criteria are met.
 
 Relevant evidence should be linked or recorded in Jira, including pull requests, test results or documentation.
 
@@ -96,7 +96,7 @@ Depending on the type of work, this may include:
  - Screenshots or demonstration results.
  - Meeting notes or recorded team decisions.
 
-Evidence should be sufficcient for another team member to understand what was delivered and how it was verified.
+Evidence should be sufficient for another team member to understand what was delivered and how it was verified.
 
 ## Risk Register
 
