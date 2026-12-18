@@ -14,7 +14,7 @@ Group 2 will develop an online application system for a range of grants that sup
 - [Quality](docs/QUALITY.md)
 - [Deployment](docs/DEPLOYMENT.md)
 - [Changelog](CHANGELOG.md)
-- [Project Log](docs/PROJECT_LOG.md)
+- [Individual Project Contribution Logs](docs/project-log/)
 - [Meetings and Notes](#meetings-and-notes)
 - [Useful Links](#useful-links)
 - [More Information](#more-information)
