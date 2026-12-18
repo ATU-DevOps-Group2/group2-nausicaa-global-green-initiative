@@ -36,5 +36,5 @@ to record individual project contributions.
 - [KAN-191 – Individual contribution logs](https://group2prototype.atlassian.net/browse/KAN-191)
 - [KAN-192 – Maintenance process](https://group2prototype.atlassian.net/browse/KAN-192)
 - [Contribution Log Template](TEMPLATE_LOG.md)
-
+- [GitHub Pull Request #9](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/9)
 ---
