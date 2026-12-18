@@ -9,3 +9,32 @@ to record individual project contributions.
 
 ## Contribution Records
 
+## 2026-12-18 | Establish individual project contribution logs
+
+**Sprint:** Sprint 1  
+**Jira:** [KAN-189](https://group2prototype.atlassian.net/browse/KAN-189)  
+**Activity type:** Documentation
+
+### Contribution
+
+- Proposed a standardised approach to recording individual
+  project contributions.
+- Created a Markdown contribution log template.
+- Created individual contribution logs for all 10 team members.
+- Defined guidelines for maintaining contribution logs.
+- Organised the implementation into three Jira subtasks.
+
+### Outcome
+
+- A standard contribution log structure has been implemented.
+- Each team member has a dedicated Markdown file.
+- Documentation is ready for team review and approval.
+
+### Evidence
+
+- [KAN-190 – Contribution log template](https://group2prototype.atlassian.net/browse/KAN-190)
+- [KAN-191 – Individual contribution logs](https://group2prototype.atlassian.net/browse/KAN-191)
+- [KAN-192 – Maintenance process](https://group2prototype.atlassian.net/browse/KAN-192)
+- [Contribution Log Template](TEMPLATE_LOG.md)
+
+---
