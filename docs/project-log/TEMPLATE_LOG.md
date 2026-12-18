@@ -5,6 +5,20 @@ Copy the entry template below for each meaningful contribution or completed work
 
 Use the actual Jira key and direct evidence links where available. Mark fields that do not apply as `N/A`. Record your own contribution and its actual outcome, not the work of the entire team.
 
+## Maintenance Guidelines
+
+- Maintain your own individual contribution log.
+- Add an entry after each significant contribution or completed work item.
+- Update your log as part of the Pull Request for your Jira work item.
+- Record contributions that do not require your own Pull Request
+  separately, including peer reviews, discussions and contributions
+  to other team members' work items.
+- Use the actual date and relevant Jira work item key.
+- Describe your personal contribution and its specific outcome.
+- Include direct links to supporting evidence where available.
+- Follow the entry format provided below.
+- Do not include credentials or sensitive information.
+
 ## Copyable entry template
 
 ```markdown
