@@ -16,6 +16,13 @@
 
 Jira workflow: To Do, In Progress, Review, Done
 
+### Jira Work Item Templates
+
+Use the following templates to maintain consistent work item descriptions and progress reporting across the team:
+
+- [Jira Task Template](templates/JIRA_TASK_TEMPLATE.md)
+- [Jira Work Progress Comment Template](templates/JIRA_COMMENT_TEMPLATE.md)
+
 ## GitHub version control
 
 <<Git>>

@@ -38,3 +38,32 @@ to record individual project contributions.
 - [Contribution Log Template](TEMPLATE_LOG.md)
 - [GitHub Pull Request #9](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/9)
 ---
+
+## 2026-12-19 | Establish Jira work item templates
+
+**Sprint:** Sprint 0<br>
+**Jira:** [KAN-115](https://group2prototype.atlassian.net/browse/KAN-115)<br>
+**Activity type:** Documentation
+
+### Contribution
+
+- Reviewed existing Jira work item descriptions and progress comments.
+- Identified inconsistencies in task formatting and supporting evidence.
+- Defined a standard structure for Jira work item descriptions.
+- Created a reusable Jira Task Template.
+- Created a reusable Jira Work Progress Comment Template.
+- Added links to both templates in README.md and docs/PROCESS.md.
+
+### Outcome
+
+- Standardised templates for Jira work items and progress reporting are prepared.
+- Both templates are accessible through the main project documentation.
+- Changes are ready for team review and approval.
+
+### Evidence
+
+- [KAN-115 - Jira work item conventions](https://group2prototype.atlassian.net/browse/KAN-115)
+- [Jira Task Template](../templates/JIRA_TASK_TEMPLATE.md)
+- [Jira Work Progress Comment Template](../templates/JIRA_COMMENT_TEMPLATE.md)
+- [Project README](../../README.md)
+- [Project Process Documentation](../PROCESS.md)

@@ -15,6 +15,8 @@ Group 2 will develop an online application system for a range of grants that sup
 - [Deployment](docs/DEPLOYMENT.md)
 - [Changelog](CHANGELOG.md)
 - [Individual Project Contribution Logs](docs/project-log/)
+- [Jira Task Template](docs/templates/JIRA_TASK_TEMPLATE.md)
+- [Jira Work Progress Comment Template](docs/templates/JIRA_COMMENT_TEMPLATE.md)
 - [Meetings and Notes](#meetings-and-notes)
 - [Useful Links](#useful-links)
 - [More Information](#more-information)
