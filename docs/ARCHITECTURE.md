@@ -20,15 +20,15 @@ alternatives and decision status.
 
 ## Architecture Views
 
-| No. | Architecture View                                          | Status   |
-|-----|------------------------------------------------------------|----------|
-| 01  | [Application Architecture](architecture/01-application.md) | Proposed |
-| 02  | Component Deployment Architecture                          | Pending  |
-| 03  | Local Development Architecture                             | Pending  |
-| 04  | Infrastructure Architecture                                | Pending  |
-| 05  | CI/CD Pipeline Architecture                                | Pending  |
-| 06  | Operational Architecture                                   | Pending  |
-| 07  | Testing Architecture                                       | Pending  |
+| No. | Architecture View                                                  | Status   |
+|-----|--------------------------------------------------------------------|----------|
+| 01  | [Application Architecture](architecture/01-application.md)         | Proposed |
+| 02  | [Component Deployment Architecture](architecture/02-deployment.md) | Proposed |
+| 03  | Local Development Architecture                                     | Pending  |
+| 04  | Infrastructure Architecture                                        | Pending  |
+| 05  | CI/CD Pipeline Architecture                                        | Pending  |
+| 06  | Operational Architecture                                           | Pending  |
+| 07  | Testing Architecture                                               | Pending  |
 
 ## Architecture Review Process
 

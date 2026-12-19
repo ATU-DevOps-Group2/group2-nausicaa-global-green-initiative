@@ -37,6 +37,7 @@ to record individual project contributions.
 - [KAN-192 – Maintenance process](https://group2prototype.atlassian.net/browse/KAN-192)
 - [Contribution Log Template](TEMPLATE_LOG.md)
 - [GitHub Pull Request #9](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/9)
+
 ---
 
 ## 2026-12-18 | Application Architecture proposal
@@ -66,6 +67,35 @@ to record individual project contributions.
 ### Evidence
 
 - [Application Architecture](../architecture/01-application.md)
+- [System Architecture Overview](../ARCHITECTURE.md)
+- [GitHub Draft PR #10](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/10)
+
+---
+
+## 2026-12-19 | Component Deployment Architecture proposal
+
+**Sprint:** Sprint 1<br>
+**Jira:** [KAN-184](https://group2prototype.atlassian.net/browse/KAN-184)<br>
+**Activity type:** Architecture
+
+### Contribution
+
+- Designed the proposed component deployment architecture.
+- Defined the monorepo structure and independent deployment units.
+- Proposed a base Compose file with environment-specific overrides.
+- Defined staging and production environment isolation.
+- Defined separate application and database networks.
+- Analyzed architectural advantages, trade-offs and alternatives.
+- Prepared the architecture diagram and supporting documentation.
+
+### Outcome
+
+- Component Deployment Architecture proposal documented.
+- Documentation prepared for team review and discussion.
+
+### Evidence
+
+- [Component Deployment Architecture](../architecture/02-deployment.md)
 - [System Architecture Overview](../ARCHITECTURE.md)
 - [GitHub Draft PR #10](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/10)
 
