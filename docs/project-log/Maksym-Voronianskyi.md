@@ -100,3 +100,34 @@ to record individual project contributions.
 - [GitHub Draft PR #10](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/10)
 
 ---
+
+## 2026-12-19 | Local Development Architecture proposal
+
+**Sprint:** Sprint 1<br>
+**Jira:** [KAN-185](https://group2prototype.atlassian.net/browse/KAN-185)<br>
+**Activity type:** Architecture
+
+### Contribution
+
+- Designed the proposed local development architecture.
+- Defined the development-specific Compose configuration.
+- Proposed reusing Dockerfiles across environments.
+- Defined source code bind mounts and reload behavior.
+- Defined the local development runtime using Werkzeug.
+- Documented local access and persistent database storage.
+- Analyzed architectural advantages, trade-offs and alternatives.
+- Prepared the architecture diagram and documentation.
+
+### Outcome
+
+- Local Development Architecture proposal documented.
+- Documentation prepared for team review and discussion.
+
+### Evidence
+
+- [Local Development Architecture](../architecture/03-local-development.md)
+- [System Architecture Overview](../ARCHITECTURE.md)
+- [GitHub Draft PR #10](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/10)
+
+---
+
