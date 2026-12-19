@@ -11,7 +11,7 @@ to record individual project contributions.
 
 ## 2026-12-18 | Establish individual project contribution logs
 
-**Sprint:** Sprint 1  
+**Sprint:** Sprint 0  
 **Jira:** [KAN-189](https://group2prototype.atlassian.net/browse/KAN-189)  
 **Activity type:** Documentation
 
