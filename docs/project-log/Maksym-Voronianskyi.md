@@ -42,7 +42,7 @@ to record individual project contributions.
 
 ## 2026-12-18 | Application Architecture proposal
 
-**Sprint:** Sprint 1<br>
+**Sprint:** Sprint 0<br>
 **Jira:** [KAN-183](https://group2prototype.atlassian.net/browse/KAN-183)<br>
 **Activity type:** Architecture
 
@@ -74,7 +74,7 @@ to record individual project contributions.
 
 ## 2026-12-19 | Component Deployment Architecture proposal
 
-**Sprint:** Sprint 1<br>
+**Sprint:** Sprint 0<br>
 **Jira:** [KAN-184](https://group2prototype.atlassian.net/browse/KAN-184)<br>
 **Activity type:** Architecture
 
@@ -103,7 +103,7 @@ to record individual project contributions.
 
 ## 2026-12-19 | Local Development Architecture proposal
 
-**Sprint:** Sprint 1<br>
+**Sprint:** Sprint 0<br>
 **Jira:** [KAN-185](https://group2prototype.atlassian.net/browse/KAN-185)<br>
 **Activity type:** Architecture
 
