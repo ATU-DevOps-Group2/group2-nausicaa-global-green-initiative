@@ -3,6 +3,23 @@
 Use this template when creating Jira work items.
 Retain only the sections applicable to the work item.
 
+### Minimum Required Information
+
+Every work item must have a clear summary, an appropriate
+issue type and a description.
+
+- Epic: objective, scope and expected outcomes.
+- Story: user need, expected benefit and acceptance criteria.
+- Task or Subtask: objective, scope and expected deliverables.
+- Bug: actual behaviour, expected behaviour and reproduction steps.
+
+Identify relevant dependencies and acceptance criteria where
+applicable. Complete planning fields when the work is refined
+and selected for a sprint.
+
+Before sprint selection, applicable Definition of Ready
+requirements must be satisfied.
+
 ### Objective
 
 Describe the purpose of the work item and its expected outcome.
@@ -22,15 +39,6 @@ Describe the purpose of the work item and its expected outcome.
 
 - Identify the expected documents, code or infrastructure.
 - Identify the expected supporting evidence.
-
-### Work Item Types
-
-Adapt the template to the type of work:
-
-- Epic: overall objective, scope and expected outcomes.
-- Story: user need, expected benefit and acceptance criteria.
-- Task or Subtask: objective, scope, acceptance criteria and deliverables.
-- Bug: observed behaviour, expected behaviour, reproduction steps and verification criteria.
 
 ### Jira Fields
 

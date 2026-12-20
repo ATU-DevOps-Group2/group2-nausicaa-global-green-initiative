@@ -14,7 +14,84 @@
 
 ## Agile project management methods/principles (jira)
 
-Jira workflow: To Do, In Progress, Review, Done
+### Jira Working Process
+
+Jira is used for work management, planning and delivery tracking.
+GitHub is used for implementation, technical collaboration,
+version control and code review.
+
+#### Define
+
+- Create work items in the backlog using the appropriate issue type.
+- Define the objective, scope, acceptance criteria and expected deliverables where applicable.
+- Identify relevant dependencies and known blockers.
+- Use the [Jira Task Template](templates/JIRA_TASK_TEMPLATE.md).
+- Work awaiting implementation remains in To Do.
+
+#### Plan
+
+- The Product Owner prioritises the backlog with input from the team.
+- Clarify requirements and dependencies during backlog refinement.
+- Agree the sprint goal.
+- Select work items that satisfy the Definition of Ready.
+- Estimate and allocate work, considering team availability.
+- Include the agreed work items in the sprint.
+
+#### Implement
+
+- The assignee moves the work item to In Progress when work begins.
+- Perform the work within the agreed scope.
+- Follow the GitHub contribution workflow where applicable.
+- Record technical discussions and implementation feedback in GitHub.
+- Keep Jira status, progress and relevant blockers up to date.
+
+#### Review
+
+- Record deliverables and supporting verification evidence.
+- Move the work item to In Review when ready for verification.
+- Review code and documentation changes through GitHub pull requests where applicable.
+- Verify acceptance criteria and applicable Definition of Done requirements.
+- Return work requiring further corrections to In Progress.
+
+#### Complete
+
+- Record or link the required completion and verification evidence.
+- Apply the existing Definition of Done and Evidence of Completion requirements.
+- Move the work item to Done only when all applicable completion and review requirements have been satisfied.
+
+### Sprint Progress and Unfinished Work
+
+- Use the Jira Scrum Board and Dashboard to monitor sprint progress, work allocation, pending reviews and unassigned work.
+- Discuss blockers and progress against the sprint goal.
+- Review completed and unfinished work at the end of the sprint.
+- Return unfinished work to the backlog or replan it for a subsequent sprint, as agreed by the team.
+
+### Change and Blocker Handling
+
+- Record technical discussions, implementation issues and review feedback in the relevant GitHub pull request or issue.
+- Record defects requiring separate work, scope changes and blockers affecting project delivery in Jira.
+- Link related Jira work items and GitHub resources where applicable.
+- Identify ownership and required follow-up actions.
+- Review and agree proposed scope changes with the Product Owner and affected team members before implementation.
+- Record agreed decisions and update relevant work items.
+- Avoid unnecessary duplication of information between Jira and GitHub.
+
+Project-level risks are managed separately through the Risk
+Register under KAN-125 and KAN-130.
+
+### Project Delivery Dashboard
+
+Use the following shared Jira resources:
+
+- [Jira Scrum Board](https://group2prototype.atlassian.net/jira/software/projects/KAN/boards/2)
+- [Jira Project Backlog](https://group2prototype.atlassian.net/jira/software/projects/KAN/boards/2/backlog)
+- [Green Grants Dashboard](https://group2prototype.atlassian.net/jira/dashboards/10001)
+
+The dashboard provides visibility of sprint progress,
+team workload, pending reviews and unassigned work.
+
+Dashboard and supporting filter sharing permissions are
+configured for the project team.
 
 ### Jira Work Item Templates
 
@@ -49,7 +126,7 @@ An item is considered ready when:
  - No unresolved blockers prevent the work from starting.
  - The team understands the work sufficiently to estimate it.
  - The item is small enough to complete within the intended sprint.
- - The item has been reviewed and prioritised for sprint planning.
+ - The item has been reviewed and prioritized for sprint planning.
 
 Items that do not meet these criteria should be refined before being committed to a sprint.
 
