@@ -64,6 +64,8 @@ Their assessments and proposed responses have been added for team review and are
 Preventive actions reduce likelihood or impact. Contingency actions describe the response if a risk materialises.<br>
 High risks and material security, cost or scope implications must be discussed with the Product Owner and affected team
 members.<br>
+The current Scrum Master records escalation decisions and agreed actions in relevant
+Jira work items.<br>
 Actual incidents, defects and blockers are tracked in relevant Jira work items. Risk records must be updated to reflect
 changed exposure.
 
@@ -73,6 +75,9 @@ Risks are reviewed during existing sprint planning, progress or review discussio
 changes.<br>
 An additional review is triggered by a new material risk, architecture change, incident, reassessment or verified
 control.<br>
+The current Scrum Master involves the Product Owner and affected team members as
+appropriate.<br>
+Review findings update likelihood, impact, owner, response actions and status when needed.<br>
 A separate risk meeting is not required.
 
 ## Jira Traceability
@@ -80,6 +85,9 @@ A separate risk meeting is not required.
 Use existing Jira implementation tasks for risk controls wherever possible.<br>
 Reference the risk ID in relevant Jira tasks, architecture documents or pull requests when useful. Avoid creating a
 separate Jira task for every risk.<br>
+Risk records must include an ID, description, likelihood, impact, score, owner,
+mitigation, contingency, related Jira work and status.<br>
+Changes to risk ownership or status are recorded in the register and relevant Jira work.<br>
 A risk moves to Controlled only when supporting verification evidence exists.<br>
 Related process
 tasks: [KAN-126](https://group2prototype.atlassian.net/browse/KAN-126), [KAN-127](https://group2prototype.atlassian.net/browse/KAN-127), [KAN-128](https://group2prototype.atlassian.net/browse/KAN-128), [KAN-129](https://group2prototype.atlassian.net/browse/KAN-129), [KAN-130](https://group2prototype.atlassian.net/browse/KAN-130).
