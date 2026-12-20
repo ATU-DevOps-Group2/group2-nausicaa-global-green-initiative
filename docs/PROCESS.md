@@ -1,16 +1,10 @@
 # Process
 
-## Social Contract
-
-<<>>
-
 ## Communication
 
-<<>>
-
-## Agile way of working
-
-<<>>
+- Jira is used for work allocation, progress tracking, blockers and delivery evidence.
+- GitHub is used for code, documentation changes, technical discussions and pull request reviews.
+- Important decisions affecting scope or delivery should be recorded in the relevant Jira work item.
 
 ## Agile project management methods/principles (jira)
 
@@ -18,15 +12,10 @@ Jira workflow: To Do, In Progress, Review, Done
 
 ## GitHub version control
 
-<<Git>>
-
-## Branching Strategy
-
-<<>>
+GitHub contribution, branching, commit and pull request conventions are documented
+in [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Estimating Story Points
-
-The team's velocity is calculated by <<>>.
 
 The team's current story point velocity is "N/A".
 
@@ -95,4 +84,20 @@ Evidence should be sufficient for another team member to understand what was del
 
 ## Risk Register
 
-<<>>
+The [Project Risk Register](RISK_REGISTER.md) records identified risks, likelihood, impact, ownership, planned
+responses, related Jira work and verification status.
+
+- Identify and assess material risks during architecture design, planning, implementation and project review.
+- Use the likelihood and impact criteria defined in the Risk Register.
+- The current Scrum Master coordinates risk management and maintains the register.
+- Review risks during existing team meetings and at Scrum Master handover.
+- Review material changes, incidents and newly verified controls when they occur.
+- Agree preventive actions and contingency responses with relevant team members.
+- Escalate high risks and significant delivery, security or cost decisions to the Product Owner and affected team
+  members.
+- Use existing Jira tasks to track implementation of controls, referencing risk IDs where applicable.
+- Record incidents, defects and blockers in the relevant Jira tasks.
+- Mark risks Controlled only when the corresponding measures have been implemented and verified.
+
+Risk management is coordinated through [KAN-125](https://group2prototype.atlassian.net/browse/KAN-125) and its subtasks
+KAN-126 to KAN-130.
