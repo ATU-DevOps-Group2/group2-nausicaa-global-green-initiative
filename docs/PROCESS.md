@@ -1,5 +1,9 @@
 # Process
 
+## Social Contract
+
+<<>>
+
 ## Communication
 
 - Jira is used for work allocation, progress tracking, blockers and delivery evidence.
