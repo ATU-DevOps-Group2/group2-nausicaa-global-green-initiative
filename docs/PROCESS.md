@@ -2,7 +2,20 @@
 
 ## Social Contract
 
-<<>>
+Team members are expected to:
+
+- Attend agreed team meetings.
+- Communicate absences, delays and blockers.
+- Take responsibility for assigned tasks.
+- Keep Jira work items and completion evidence up to date.
+- Communicate respectfully and participate in peer reviews.
+
+### Response and Absence Expectations
+
+- Aim to respond to project-related messages within one working day.
+- Notify the team of expected absences as early as possible.
+- Communicate delays that may affect sprint commitments.
+- Record important decisions and agreed actions in Jira or project documentation.
 
 ## Communication
 
