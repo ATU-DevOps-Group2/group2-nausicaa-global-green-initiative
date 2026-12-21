@@ -11,7 +11,7 @@ to record individual project contributions.
 
 ## 2026-12-17 | Define readiness and completion criteria
 
-**Sprint:** Sprint 1  
+**Sprint:** Sprint 0  
 **Jira:** [KAN-121](https://group2prototype.atlassian.net/browse/KAN-121)  
 **Activity type:** Documentation
 
