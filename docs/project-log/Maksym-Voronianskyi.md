@@ -269,3 +269,48 @@ to record individual project contributions.
 - [KAN-104 - Review and approve the agreement](https://group2prototype.atlassian.net/browse/KAN-104)
 
 ---
+
+## 2026-12-22 | CI/CD Pipeline Architecture proposal
+
+**Sprint:** Sprint 0<br>
+**Jira:** [KAN-187](https://group2prototype.atlassian.net/browse/KAN-187)<br>
+**Activity type:** Architecture / DevOps
+
+### Contribution
+
+- Analysed the CI/CD requirements and proposed a modular<br>
+  GitHub Actions architecture.
+- Designed separate CI and CD orchestrators and reusable workflows.
+- Defined the Early Security, Final Quality, Artifact Security<br>
+  and Production Release Gates.
+- Specified frontend, backend and ephemeral integration testing<br>
+  using Docker Compose.
+- Designed immutable image promotion using version tags<br>
+  and SHA-256 digests.
+- Defined staging smoke tests, Playwright E2E and OWASP ZAP DAST.
+- Documented production approval, post-deployment verification<br>
+  and rollback procedures.
+- Addressed PostgreSQL migration compatibility, database backups<br>
+  and recovery requirements.
+- Defined Slack failure notifications and incident handling.
+- Modelled pipeline dependencies as a directed acyclic graph (DAG).
+- Performed preliminary PERT/CPM critical path analysis<br>
+  using illustrative duration estimates.
+- Prepared the CI/CD architecture diagram and Markdown documentation.
+- Updated the KAN-187 Jira description and acceptance criteria.
+- Added the architecture proposal to Draft PR #10.
+
+### Outcome
+
+- CI/CD Pipeline Architecture proposal documented.
+- Architecture diagram and Markdown documentation submitted<br>
+  for team review in Draft PR #10.
+- Workflow dependencies, quality gates and recovery controls defined.
+- Team feedback and architecture approval pending.
+
+### Evidence
+
+- [KAN-187 — CI/CD Pipeline Architecture](https://group2prototype.atlassian.net/browse/KAN-187)
+- [CI/CD Architecture Documentation](../architecture/05-cicd.md)
+- [CI/CD Architecture Diagram](../architecture/diagrams/05-cicd.png)
+- [GitHub Draft PR #10](https://github.com/ATU-DevOps-Group2/group2-nausicaa-global-green-initiative/pull/10)
