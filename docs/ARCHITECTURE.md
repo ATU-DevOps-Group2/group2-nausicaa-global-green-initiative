@@ -26,7 +26,7 @@ alternatives and decision status.
 | 02  | [Component Deployment Architecture](architecture/02-deployment.md)     | Proposed |
 | 03  | [Local Development Architecture](architecture/03-local-development.md) | Proposed |
 | 04  | Infrastructure Architecture                                            | Pending  |
-| 05  | CI/CD Pipeline Architecture                                            | Pending  |
+| 05  | [CI/CD Pipeline Architecture](architecture/05-cicd.md)                 | Proposed |
 | 06  | Operational Architecture                                               | Pending  |
 | 07  | Testing Architecture                                                   | Pending  |
 
